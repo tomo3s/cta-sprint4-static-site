@@ -1,0 +1,16 @@
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+crash.log
+crash.*.log
+*.tfplan
+
+# tfvars (environment-specific)
+terraform.tfvars
+*.auto.tfvars
+
+# CLI / editor
+.vscode/
+.DS_Store
+Thumbs.db
